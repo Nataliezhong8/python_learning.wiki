@@ -9,7 +9,14 @@ The maximum depth of the tree. If None, then nodes are expanded until all leaves
 
 ### **freqently used Methods:**
 **fit**(self, X, y[, sample_weight, …])	Build a decision tree classifier from the training set (X, y).
+
 **get_params**(self[, deep]) Get parameters for this estimator.
+
 **predict**(self, X[, check_input]) Predict class or regression value for X.
+
+Returns:
+  y : array of shape = [n_samples] or [n_samples, n_outputs]. The predicted classes, or the predict values.
+
 **predict_proba**(self, X[, check_input]) Predict class probabilities of the input samples X.
+
 **score**(self, X, y[, sample_weight])	Returns the mean accuracy on the given test data and labels.
