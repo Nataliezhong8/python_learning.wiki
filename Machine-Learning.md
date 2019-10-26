@@ -23,3 +23,19 @@ output: `array([[ 1.,  0.,  0.,  1.,  0.,  0.,  0.,  0.,  1.]])`
 1 0 2
 
 要进行编码的参数[0 , 1,  3]， 0作为第一个特征编码为10,  1作为第二个特征编码为010， 3作为第三个特征编码为0001.  故此编码结果为 1 0 0 1 0 0 0 0 1
+
+# accuracy_score
+**accuracy_score(y_true, y_pred, normalize=True, sample_weight=None)**
+
+Parameters:
+y_true : 1d array-like, or label indicator array / sparse matrix
+Ground truth (correct) labels.
+
+y_pred : 1d array-like, or label indicator array / sparse matrix
+Predicted labels, as returned by a classifier.
+
+normalize : bool, optional (default=True)
+If False, return the number of correctly classified samples. Otherwise, return the fraction of correctly classified samples.
+
+sample_weight : array-like of shape = [n_samples], optional
+Sample weights.
