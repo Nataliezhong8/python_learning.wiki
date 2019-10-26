@@ -39,3 +39,6 @@ If False, return the number of correctly classified samples. Otherwise, return t
 
 sample_weight : array-like of shape = [n_samples], optional
 Sample weights.
+
+Returns: 
+score: float
